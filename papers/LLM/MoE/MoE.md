@@ -64,6 +64,7 @@ The experiments demonstrated that sparsely-gated MoE layers can provide a large 
 - The results showed that model capacity can be increased by more than 1000× while keeping computation relatively small.
 - The authors found a way to do effective conditional computing with minimal communication between GPUs.
 - The paper introduced loss function to solve sparsity and irregularities in load balancing.
+- This paper offers a powerful scaling strategy.
 
 ---
 
@@ -71,6 +72,12 @@ The experiments demonstrated that sparsely-gated MoE layers can provide a large 
 - This solution the paper offers needs massive global batch sizes to ensure that each individual expert receives enough tokens for training.
 - Although the authors observe that experts specialize according to syntax and semantics, the paper does not provide a complete explanation of how or why these specializations emerge.
 - In a highly heterogeneous dataset the significant increase in the number of parameters caused performance degradation.
+
+---
+
+## Personal Notes
+- I find this paper revolutionary in parallelizing high computational models. This approach opens the door for increasing the model capacity significantly while maintaining moderate computations per example by activating only a small subset for each input.
+- Expert specialization is interesting but not guaranteed to be stable or interpretable. The experts should be seen primarily as learned computational partitions.
 
 ---
 
