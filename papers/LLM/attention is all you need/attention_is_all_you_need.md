@@ -51,6 +51,11 @@ This new model has a lot of strong points:
 
 ---
 
+## Personal Notes
+This is a revolutionary paper in large language models because of the introduction of **transformers**. The transformer's main breakthrough is replacing recurrence with attention, allowing each token to have context-aware embeddings with considering its position in the sequence. 
+
+---
+
 ## Reproducibility
 This paper results is highly reproducible. Model architecture, training parameters, and datasets are clearly explained and versioned.
 
