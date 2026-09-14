@@ -1,6 +1,7 @@
 - [x] [Attention Is All You Need](https://arxiv.org/pdf/1706.03762)
 - [x] [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805)
 - [x] [MoE](https://arxiv.org/pdf/1701.06538)
+- [ ] [Word2Vec](https://arxiv.org/pdf/1310.4546)
 - [ ] [ELMO](https://arxiv.org/pdf/1802.05365)
 - [ ] [LoRA](https://arxiv.org/pdf/2106.09685)
 - [ ] [VIT](https://arxiv.org/pdf/2010.11929)
@@ -8,3 +9,4 @@
 - [ ] [RAG](https://arxiv.org/pdf/2005.11401)
 - [ ] [LLaMA](https://arxiv.org/pdf/2302.13971)
 - [ ] [RoPE](https://arxiv.org/pdf/2104.09864)
+- [ ] [R2-Dreamer](https://arxiv.org/abs/2603.18202)
