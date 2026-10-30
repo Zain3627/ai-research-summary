@@ -2,6 +2,8 @@
 - [x] [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805)
 - [x] [MoE](https://arxiv.org/pdf/1701.06538)
 - [x] [Word2Vec](https://arxiv.org/pdf/1310.4546)
+- [x] [Conformer: Convolution-augmented Transformer for Speech Recognition](https://arxiv.org/pdf/2005.08100)
+- [ ] [Categorize Early, Integrate Late: Divergent Processing Strategies in Automatic Speech Recognition](https://arxiv.org/pdf/2601.06972)
 - [ ] [GAN](https://arxiv.org/pdf/1406.2661)
 - [ ] [ELMO](https://arxiv.org/pdf/1802.05365)
 - [ ] [LoRA](https://arxiv.org/pdf/2106.09685)
