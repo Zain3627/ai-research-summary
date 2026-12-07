@@ -1,3 +1,12 @@
+---
+type: paper
+tags:
+  - research/paper
+  - research/llm
+year: 2017
+status: read
+---
+
 # Attention Is All You Need
 
 **Authors:** Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, and Łukasz Kaiser 

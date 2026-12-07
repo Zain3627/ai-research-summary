@@ -1,3 +1,12 @@
+---
+type: paper
+tags:
+  - research/paper
+  - research/llm
+year: 2017
+status: read
+---
+
 # OUTRAGEOUSLY LARGE NEURAL NETWORKS : THE SPARSELY-GATED MIXTURE-OF-EXPERTS LAYER
 
 **Authors:** Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, and Jeff Dean

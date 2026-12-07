@@ -1,3 +1,12 @@
+---
+type: paper
+tags:
+  - research/paper
+  - research/nlp
+year: 2013
+status: read
+---
+
 # Distributed Representations of Words and Phrases and their Compositionality
 
 **Authors:** Tomas Mikolov, Ilya Sutskever, Kai Chen, Greg Corrado, and Jeffrey Dean

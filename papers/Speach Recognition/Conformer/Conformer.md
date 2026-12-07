@@ -1,3 +1,12 @@
+---
+type: paper
+tags:
+  - research/paper
+  - research/asr
+year: 2020
+status: read
+---
+
 # Conformer: Convolution-augmented Transformer for Speech Recognition
 
 **Authors:** Anmol Gulati, James Qin, Chung-Cheng Chiu, Niki Parmar, Yu Zhang, Jiahui Yu, Wei Han, Shibo Wang, Zhengdong Zhang, Yonghui Wu, and Ruoming Pang  

@@ -1,3 +1,12 @@
+---
+type: paper
+tags:
+  - research/paper
+  - research/llm
+year: 2018
+status: read
+---
+
 # BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
 
 **Authors:** Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova

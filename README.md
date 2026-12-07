@@ -29,6 +29,9 @@ These notes are written in my own words as a learning resource. They are not sub
 | [Attention Is All You Need](papers/LLM/attention%20is%20all%20you%20need/attention_is_all_you_need.md) | 2017 | The Transformer architecture and multi-head self-attention |
 | [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](papers/LLM/MoE/MoE.md) | 2017 | Scaling model capacity through sparse conditional computation |
 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](papers/LLM/BERT/BERT.md) | 2018 | Deep bidirectional pre-training with masked language modeling |
+| [Conformer: Convolution-augmented Transformer for Speech Recognition](papers/Speach%20Recognition/Conformer/Conformer.md) | 2020 | Combining convolution and self-attention to model local and global structure in speech |
+
+  [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](https://arxiv.org/abs/2607.03936) (2026), on how Arabic LLMs represent dialects internally and whether those representations can be used to steer generation.
 
 See the [reading list](reading_list.md) for completed papers and topics I plan to study next.
 
@@ -40,15 +43,18 @@ See the [reading list](reading_list.md) for completed papers and topics I plan t
 ├── reading_list.md    # Reading progress and planned papers
 ├── template.md        # Structure used for new paper notes
 └── papers/
-    ├── LLM/           # Notes on language-model architectures
-    └── NLP/           # Notes on foundational NLP methods
+    ├── LLM/                 # Notes on language-model architectures
+    ├── NLP/                 # Notes on foundational NLP methods
+    └── Speach Recognition/  # Notes on speech models
 ```
 
 Each paper directory generally contains the original paper as a PDF, my Markdown analysis, and an `images/` directory when the notes use supporting figures.
 
 ## Direction
 
-The next stages of this project are to expand the collection across language modeling, retrieval, generative models, and computer vision; revisit older notes as my understanding deepens; and add reproducibility work for selected papers when implementations are available.
+My current focus is how language models represent languages and dialects: multilingual representations, the interpretability of Arabic LLMs, and the evaluation of models on dialectal Arabic. The papers queued in the [reading list](reading_list.md) follow this thread, from the foundations of multilingual pre-training (multilingual BERT, XLM-R) to recent work on steering and benchmarking Arabic dialects.
+
+Beyond this focus, I will keep expanding the collection across language modeling, retrieval, generative models, and computer vision; revisit older notes as my understanding deepens; and add reproducibility work for selected papers when implementations are available.
 
 ## Contributing
 
