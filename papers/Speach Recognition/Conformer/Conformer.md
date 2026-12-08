@@ -2,7 +2,7 @@
 type: paper
 tags:
   - research/paper
-  - research/asr
+  - research/speach-recognition
 year: 2020
 status: read
 ---

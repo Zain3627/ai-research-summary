@@ -30,6 +30,7 @@ These notes are written in my own words as a learning resource. They are not sub
 | [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](papers/LLM/MoE/MoE.md) | 2017 | Scaling model capacity through sparse conditional computation |
 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](papers/LLM/BERT/BERT.md) | 2018 | Deep bidirectional pre-training with masked language modeling |
 | [Conformer: Convolution-augmented Transformer for Speech Recognition](papers/Speach%20Recognition/Conformer/Conformer.md) | 2020 | Combining convolution and self-attention to model local and global structure in speech |
+| [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](papers/Computer%20Vision/VICReg/VICReg.md) | 2021 | Preventing representation collapse with explicit variance and covariance terms on each branch |
 | [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](https://arxiv.org/abs/2607.03936) | 2026 | How Arabic LLMs represent dialects internally and whether those representations can be used to steer generation.
 
 See the [reading list](reading_list.md) for completed papers and topics I plan to study next.
@@ -42,6 +43,7 @@ See the [reading list](reading_list.md) for completed papers and topics I plan t
 ├── reading_list.md    # Reading progress and planned papers
 ├── template.md        # Structure used for new paper notes
 └── papers/
+    ├── Computer Vision/     # Notes on vision and representation-learning methods
     ├── LLM/                 # Notes on language-model architectures
     ├── NLP/                 # Notes on foundational NLP methods
     └── Speach Recognition/  # Notes on speech models
