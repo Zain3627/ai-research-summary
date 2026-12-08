@@ -31,7 +31,7 @@ These notes are written in my own words as a learning resource. They are not sub
 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](papers/LLM/BERT/BERT.md) | 2018 | Deep bidirectional pre-training with masked language modeling |
 | [Conformer: Convolution-augmented Transformer for Speech Recognition](papers/Speach%20Recognition/Conformer/Conformer.md) | 2020 | Combining convolution and self-attention to model local and global structure in speech |
 | [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](papers/Computer%20Vision/VICReg/VICReg.md) | 2021 | Preventing representation collapse with explicit variance and covariance terms on each branch |
-| [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](papers/LLM/Arabic%20Dialect%20Steering/Arabic%20Dialect%20Steering.md) | 2026 | How Arabic LLMs represent dialects internally and whether those representations can be used to steer generation.
+| [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](papers/LLM/Arabic%20Dialect%20Steering/Arabic%20Dialect%20Steering.md) | 2026 | How Arabic LLMs represent dialects internally, and whether those representations can steer generation |
 
 See the [reading list](reading_list.md) for completed papers and topics I plan to study next.
 
@@ -44,7 +44,7 @@ See the [reading list](reading_list.md) for completed papers and topics I plan t
 ├── template.md        # Structure used for new paper notes
 └── papers/
     ├── Computer Vision/     # Notes on vision and representation-learning methods
-    ├── LLM/                 # Notes on language-model architectures
+    ├── LLM/                 # Notes on language-model architectures and interpretability
     ├── NLP/                 # Notes on foundational NLP methods
     └── Speach Recognition/  # Notes on speech models
 ```
@@ -53,7 +53,9 @@ Each paper directory generally contains the original paper as a PDF, my Markdown
 
 ## Direction
 
-My current focus is how language models represent languages and dialects: multilingual representations, the interpretability of Arabic LLMs, and the evaluation of models on dialectal Arabic. The papers queued in the [reading list](reading_list.md) follow this thread, from the foundations of multilingual pre-training (multilingual BERT, XLM-R) to recent work on steering and benchmarking Arabic dialects.
+My current focus is how language models represent languages and dialects: multilingual representations, the interpretability of Arabic LLMs, and the evaluation of models on dialectal Arabic. The first review in this direction, [Can Dialects Be Steered Like Languages?](papers/LLM/Arabic%20Dialect%20Steering/Arabic%20Dialect%20Steering.md), shows that dialect information in Arabic LLMs is both sparse (a few late-layer neurons) and distributed (a direction in the residual stream). The papers queued in the [reading list](reading_list.md) continue this thread, from the foundations of multilingual pre-training (multilingual BERT, XLM-R) to benchmarking Arabic dialects (DAR-MGSM).
+
+A second thread is representation learning: [VICReg](papers/Computer%20Vision/VICReg/VICReg.md) explains how explicit variance and covariance terms prevent embeddings from collapsing, an idea I use in my graduation project's player-embedding autoencoders.
 
 Beyond this focus, I will keep expanding the collection across language modeling, retrieval, generative models, and computer vision; revisit older notes as my understanding deepens; and add reproducibility work for selected papers when implementations are available.
 

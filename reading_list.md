@@ -5,7 +5,7 @@
 - [x] [Conformer: Convolution-augmented Transformer for Speech Recognition](https://arxiv.org/pdf/2005.08100)
 - [x] [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](https://arxiv.org/pdf/2607.03936)
 - [x] [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](https://arxiv.org/pdf/2105.04906)
-- [ ] [Benchmarking Arabic Dialects for Math Problems (DAR-MGSM)](https://arxiv.org/pdf/2610.28607)
+- [x] [Benchmarking Arabic Dialects for Math Problems (DAR-MGSM)](https://arxiv.org/pdf/2610.28607)
 - [ ] [How Multilingual is Multilingual BERT?](https://arxiv.org/pdf/1906.01502)
 - [ ] [XLM-R: Unsupervised Cross-lingual Representation Learning at Scale](https://arxiv.org/pdf/1911.02116)
 - [ ] [Categorize Early, Integrate Late: Divergent Processing Strategies in Automatic Speech Recognition](https://arxiv.org/pdf/2601.06972)
