@@ -31,7 +31,7 @@ These notes are written in my own words as a learning resource. They are not sub
 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](papers/LLM/BERT/BERT.md) | 2018 | Deep bidirectional pre-training with masked language modeling |
 | [Conformer: Convolution-augmented Transformer for Speech Recognition](papers/Speach%20Recognition/Conformer/Conformer.md) | 2020 | Combining convolution and self-attention to model local and global structure in speech |
 | [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](papers/Computer%20Vision/VICReg/VICReg.md) | 2021 | Preventing representation collapse with explicit variance and covariance terms on each branch |
-| [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](https://arxiv.org/abs/2607.03936) | 2026 | How Arabic LLMs represent dialects internally and whether those representations can be used to steer generation.
+| [Can Dialects Be Steered Like Languages? Sparse Neurons and Distributed Directions in Arabic LLMs](papers/LLM/Arabic%20Dialect%20Steering/Arabic%20Dialect%20Steering.md) | 2026 | How Arabic LLMs represent dialects internally and whether those representations can be used to steer generation.
 
 See the [reading list](reading_list.md) for completed papers and topics I plan to study next.
 
